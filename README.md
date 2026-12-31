@@ -37,7 +37,7 @@ MATLAB code and plotted results
 ## Quick Share (QR Code)
 
 - **Repository**: [https://github.com/varshney-lakshya/Satellite-Antenna-Design-145Hz](https://github.com/varshney-lakshya/Satellite-Antenna-Design-145Hz)
-- **Live / Reference**: [https://autode.sk/4dCDkl9](https://autode.sk/4dCDkl9)
+- **Live / Reference**: [https://autode.sk/4kG8snv](https://autode.sk/4kG8snv)
 - **Contact**: [contact.lakshyavarshney@gmail.com](mailto:contact.lakshyavarshney@gmail.com)
 
 <img src="qr_repo.png" alt="QR Code for Satellite-Antenna-Design-145Hz" width="160" />
